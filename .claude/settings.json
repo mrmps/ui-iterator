@@ -1,0 +1,16 @@
+{
+  "skills": {
+    "iterate-ui": {
+      "path": ".claude/skills/iterate-ui.md",
+      "triggers": ["/iterate", "iterate ui", "run discriminator", "iterate on this"]
+    }
+  },
+  "prompts": {
+    "discriminator": ".claude/prompts/discriminator.md"
+  },
+  "iteration": {
+    "threshold": 0.9,
+    "maxIterations": 10,
+    "historyPath": ".iterations/"
+  }
+}

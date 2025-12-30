@@ -1,0 +1,9 @@
+# Iteration History
+
+This folder stores the history of UI iteration loops.
+
+Each iteration creates:
+- `iteration_N.md` - Human-readable log with score, reasoning, and changes
+- `screenshot_N.png` - Screenshot evaluated at that iteration
+
+The best attempt is tracked across iterations.
